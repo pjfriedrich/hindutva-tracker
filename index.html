@@ -39,7 +39,7 @@ h1,h2,h3{font-family:var(--sans);font-stretch:75%;font-weight:800;line-height:1.
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
 <mask id="cols"><rect x="0" y="0" width="64" height="64" fill="#fff"/><g fill="#000"><rect x="15.5" y="46" width="2" height="8"/><rect x="20.5" y="46" width="2" height="8"/><rect x="25.5" y="46" width="2" height="8"/><rect x="30.5" y="46" width="2" height="8"/><rect x="35.5" y="46" width="2" height="8"/><rect x="40.5" y="46" width="2" height="8"/><rect x="45.5" y="46" width="2" height="8"/></g></mask>
-<symbol id="logo" viewBox="0 0 64 64"><g fill="currentColor"><rect x="6" y="55" width="52" height="4"/><rect x="12" y="44" width="40" height="11" mask="url(#cols)"/><rect x="10" y="41.5" width="44" height="3"/><rect x="17" y="35" width="30" height="7"/><path d="M17 35.5a15 15 0 0 1 30 0z"/><rect x="29" y="16" width="6" height="6"/><path d="M27.5 16.5 32 12.5l4.5 4z"/><rect x="31.4" y="1" width="1.2" height="12"/></g><path class="pen" d="M32.6 1.6 46 6.3 37.2 7.4 47.6 12.2 32.6 12.6z"/></symbol>
+<symbol id="logo" viewBox="0 0 64 64"><g fill="currentColor"><rect x="6" y="55" width="52" height="4"/><rect x="12" y="44" width="40" height="11" mask="url(#cols)"/><rect x="10" y="41.5" width="44" height="3"/><rect x="17" y="35" width="30" height="7"/><path d="M17 35.5a15 15 0 0 1 30 0z"/><rect x="29" y="16" width="6" height="6"/><path d="M27.5 16.5 32 12.5l4.5 4z"/><rect x="31.4" y="1" width="1.2" height="12"/></g><path class="pen" fill="#F47216" d="M32.6 1.6 46 6.3 37.2 7.4 47.6 12.2 32.6 12.6z"/></symbol>
 </defs>
 </svg>
 
@@ -150,7 +150,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 <section class="sec band" id="congress">
 <div class="wrap">
 <h2>In Congress in January 2027</h2>
-<p class="lede">Four of the members the network's money follows into the new Congress. At launch, every member with network money is in the tracker.</p>
+<p class="lede">Nine of the members the network's money follows into the new Congress. At launch, every member with network money is in the tracker.</p>
 <div class="key"><span><i style="background:var(--champ)"></i>Championed: 10 or more network families gave</span><span><i style="background:var(--cult)"></i>Cultivated: 5 to 9</span><span><i style="background:var(--court)"></i>Courted: 3 or 4</span></div>
 <div class="cards" id="sitting"></div>
 </div>
@@ -250,24 +250,34 @@ footer a{color:#F4F1EB}
 <script>
 {
 const P=[
-{n:"Suhas Subramanyam",party:"Democrat",seat:"Virginia's 10th District",st:"Re-elected November 3, 2026",tot:280555,ind:235555,pac:45000,fam:65,ppl:76,since:"November 2023",tier:1,pacs:"HAPAC, A4H and HiPAC",url:"https://pieterfriedrich.substack.com/p/hindutva-squads-suhas-subramanyam",cur:1},
-{n:"Rich McCormick",party:"Republican",seat:"Georgia's 7th District",st:"Re-elected November 3, 2026",tot:140152,ind:90352,pac:49800,fam:18,ppl:18,since:"September 2019",tier:1,pacs:"HAPAC, A4H and HiPAC",cur:1},
-{n:"Amish Shah",party:"Democrat",seat:"Arizona's 1st District",st:"Elected November 3, 2026; takes office January 3, 2027",tot:99702,ind:79702,pac:20000,fam:23,ppl:26,since:"September 2023",tier:1,pacs:"HAPAC",cur:1},
-{n:"Pia Dandiya",party:"Democrat",seat:"Florida's 22nd District",st:"Elected November 3, 2026; takes office January 3, 2027",tot:46000,ind:41000,pac:5000,fam:7,ppl:7,since:"June 2025",tier:2,pacs:"HAPAC",cur:1},
+{n:"Suhas Subramanyam",party:"Democrat",seat:"Virginia's 10th District",st:"Re-elected November 3, 2026",tot:280555,ind:235555,pac:45000,fam:65,ppl:76,since:"November 2023",tier:1,pacs:"HAPAC, A4H and HiPAC",url:"https://pieterfriedrich.substack.com/p/hindutva-squads-suhas-subramanyam",cur:1,prof:1},
+{n:"Rich McCormick",party:"Republican",seat:"Georgia's 7th District",st:"Re-elected November 3, 2026",tot:140152,ind:90352,pac:49800,fam:18,ppl:18,since:"September 2019",tier:1,pacs:"HAPAC, A4H and HiPAC",cur:1,prof:1},
+{n:"Amish Shah",party:"Democrat",seat:"Arizona's 1st District",st:"Elected November 3, 2026; takes office January 3, 2027",tot:99702,ind:79702,pac:20000,fam:23,ppl:26,since:"September 2023",tier:1,pacs:"HAPAC",cur:1,prof:1},
+{n:"Mark Warner",party:"Democrat",seat:"U.S. Senate, Virginia",st:"Re-elected November 3, 2026",tot:57400,ind:57400,pac:0,fam:10,ppl:11,since:"December 2007",tier:1,pacs:"",cur:1,prof:1},
+{n:"Frank Pallone",party:"Democrat",seat:"New Jersey's 6th District",st:"Re-elected November 3, 2026",tot:52052,ind:52052,pac:0,fam:14,ppl:14,since:"March 1999",tier:1,pacs:"",cur:1,prof:1},
+{n:"Pia Dandiya",party:"Democrat",seat:"Florida's 22nd District",st:"Elected November 3, 2026; takes office January 3, 2027",tot:46000,ind:41000,pac:5000,fam:7,ppl:7,since:"June 2025",tier:2,pacs:"HAPAC",cur:1,prof:1},
+{n:"Sherrod Brown",party:"Democrat",seat:"U.S. Senate, Ohio",st:"Won Ohio's special Senate election, November 3, 2026, after serving 2007 to 2025",tot:31679,ind:31679,pac:0,fam:14,ppl:15,since:"July 1999",tier:1,pacs:"",cur:1,prof:1},
+{n:"Gregory Meeks",party:"Democrat",seat:"New York's 5th District",st:"Re-elected November 3, 2026",tot:28951,ind:21451,pac:7500,fam:10,ppl:10,since:"August 2002",tier:1,pacs:"HAPAC and A4H",cur:1},
+{n:"James Talarico",party:"Democrat",seat:"U.S. Senate, Texas",st:"Elected November 3, 2026; takes office January 3, 2027",tot:23185,ind:23185,pac:0,fam:11,ppl:12,since:"March 2026",tier:1,pacs:"",cur:1,prof:1},
 {n:"Raja Krishnamoorthi",party:"Democrat",seat:"Illinois's 8th District, 2017 to 2027",st:"Lost the Illinois Senate primary, March 17, 2026",tot:1337884,ind:1270884,pac:67000,fam:151,ppl:168,since:"April 2015",tier:1,pacs:"HAPAC, A4H and HiPAC",cur:0},
-{n:"Rakhi Israni",party:"Democrat",seat:"California's 14th District, candidate",st:"Lost in the June 2026 primaries",tot:355717,ind:335717,pac:20000,fam:100,ppl:109,since:"January 2026",tier:1,pacs:"HAPAC, A4H and HiPAC",cur:0}
+{n:"Rakhi Israni",party:"Democrat",seat:"California's 14th District, candidate",st:"Lost in the June 2026 primaries",tot:355717,ind:335717,pac:20000,fam:100,ppl:109,since:"January 2026",tier:1,pacs:"HAPAC, A4H and HiPAC",cur:0},
+{n:"Sri Preston Kulkarni",party:"Democrat",seat:"Texas's 22nd District, candidate",st:"Lost in 2018 and 2020",tot:325876,ind:308376,pac:17500,fam:68,ppl:86,since:"January 2018",tier:1,pacs:"HAPAC",cur:0},
+{n:"Tulsi Gabbard",party:"Former Democrat",seat:"Hawaii's 2nd District, 2013 to 2021",st:"Director of National Intelligence, 2025 to 2026",tot:318983,ind:310483,pac:8500,fam:105,ppl:111,since:"October 2011",tier:1,pacs:"HAPAC",cur:0},
+{n:"Shri Thanedar",party:"Democrat",seat:"Michigan's 13th District, 2023 to 2027",st:"Lost the Democratic primary, August 4, 2026",tot:188434,ind:163434,pac:25000,fam:61,ppl:64,since:"March 2023",tier:1,pacs:"HAPAC, A4H and HiPAC",cur:0},
+{n:"John Cornyn",party:"Republican",seat:"U.S. Senate, Texas, 2002 to 2027",st:"Lost the Republican primary runoff, May 26, 2026",tot:127850,ind:127850,pac:0,fam:19,ppl:22,since:"July 2002",tier:1,pacs:"",cur:0}
 ];
 const T=["","Championed","Cultivated","Courted"];
 const $=s=>Number(s).toLocaleString("en-US");
-const card=p=>{const a=Math.round(p.ind/p.tot*1000)/10,b=Math.round((100-a)*10)/10;return `<article class="card">
+const W=["","one","two","three"];
+const card=p=>{const a=Math.round(p.ind/p.tot*1000)/10,b=Math.round((100-a)*10)/10,k=p.pacs?p.pacs.split(/, | and /).length:0;return `<article class="card">
 <div class="t"><span>${p.party}</span><span class="tier c${p.tier}">${T[p.tier]}</span></div>
 <h3>${p.n}</h3><div class="seat">${p.seat}</div><div class="st">${p.st}</div>
 <div class="amt"><small>At least</small>$${$(p.tot)}</div>
-<div class="fam">in Hindutva money, from ${p.fam} network families (${p.ppl} people) and ${p.pacs.includes(",")?"three Hindutva PACs":"one Hindutva PAC"}, since ${p.since}</div>
-<div class="bar" role="img" aria-label="Individuals $${$(p.ind)}, PACs $${$(p.pac)}"><i class="a" style="width:${a}%"></i><i class="b" style="width:${b}%"></i></div>
-<div class="split"><span>People $${$(p.ind)}</span><b>PACs $${$(p.pac)}</b></div>
-<div class="pac">PAC money from ${p.pacs}</div>
-<div class="go">${p.url?`<a href="${p.url}">Read the investigation</a>`:`<span>Full profile at launch</span>`}</div>
+<div class="fam">in Hindutva money, from ${p.fam} network families (${p.ppl} people)${k?` and ${W[k]} Hindutva PAC${k>1?"s":""}`:""}, since ${p.since}</div>
+<div class="bar" role="img" aria-label="Individuals $${$(p.ind)}${k?`, PACs $${$(p.pac)}`:""}"><i class="a" style="width:${a}%"></i><i class="b" style="width:${b}%"></i></div>
+<div class="split"><span>People $${$(p.ind)}</span>${k?`<b>PACs $${$(p.pac)}</b>`:""}</div>
+${k?`<div class="pac">PAC money from ${p.pacs}</div>`:""}
+<div class="go">${p.url?`<a href="${p.url}">Read the investigation</a>`:`<span>${p.prof?"Full profile at launch":"In the tracker at launch"}</span>`}</div>
 </article>`};
 document.getElementById("sitting").innerHTML=P.filter(p=>p.cur).map(card).join("");
 document.getElementById("past").innerHTML=P.filter(p=>!p.cur).map(card).join("");
