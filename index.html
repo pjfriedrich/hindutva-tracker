@@ -142,9 +142,11 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .split{display:flex;justify-content:space-between;gap:8px;font-family:var(--sans);font-size:13px;color:var(--muted)}
 .split b{color:var(--saf-t);font-weight:600}
 .card .pac{font-family:var(--sans);font-size:13px;color:var(--muted);margin:10px 0 0;line-height:1.4}
-.card .go{margin-top:auto;padding-top:14px;font-family:var(--sans);font-size:14px;font-weight:600}
+.card .go{margin-top:auto;padding-top:14px;font-family:var(--sans);font-size:14px;font-weight:600;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
 .card .go a{color:var(--saf-t)}
 .card .go span{color:var(--muted);font-weight:500}
+.card .go .pet{display:inline-block;padding:3px 12px;border:1.5px solid var(--saf);border-radius:999px;color:var(--ink);text-decoration:none}
+.card .go .pet:hover{background:var(--saf);color:#111}
 .former .card{background:transparent}
 .note{font-family:var(--sans);font-size:13px;color:var(--muted);margin:16px 0 0}
 </style>
@@ -252,7 +254,7 @@ footer a{color:#F4F1EB}
 {
 const P=[
 {n:"Ro Khanna",party:"Democrat",seat:"California's 17th District",st:"Re-elected November 3, 2026",note:"Signed the No RSS Money pledge by August 28, 2026. Network families have given him at least $14,000 since.",tot:427615,ind:427615,pac:0,fam:39,ppl:42,since:"December 2003",tier:1,pacs:"",cur:1,prof:1},
-{n:"Suhas Subramanyam",party:"Democrat",seat:"Virginia's 10th District",st:"Re-elected November 3, 2026",tot:280555,ind:235555,pac:45000,fam:65,ppl:76,since:"November 2023",tier:1,pacs:"HAPAC, A4H and HiPAC",url:"https://pieterfriedrich.substack.com/p/hindutva-squads-suhas-subramanyam",cur:1,prof:1},
+{n:"Suhas Subramanyam",party:"Democrat",seat:"Virginia's 10th District",st:"Re-elected November 3, 2026",tot:280555,ind:235555,pac:45000,fam:65,ppl:76,since:"November 2023",tier:1,pacs:"HAPAC, A4H and HiPAC",url:"https://pieterfriedrich.substack.com/p/hindutva-squads-suhas-subramanyam",pet:"https://actionnetwork.org/petitions/suhas-subramanyam-pledge-to-refuse-rss-money-and-give-back-their-cash?source=hindutvalobby",cur:1,prof:1},
 {n:"Rich McCormick",party:"Republican",seat:"Georgia's 7th District",st:"Re-elected November 3, 2026",tot:140152,ind:90352,pac:49800,fam:18,ppl:18,since:"September 2019",tier:1,pacs:"HAPAC, A4H and HiPAC",cur:1,prof:1},
 {n:"Amish Shah",party:"Democrat",seat:"Arizona's 1st District",st:"Elected November 3, 2026; takes office January 3, 2027",tot:103002,ind:83002,pac:20000,fam:23,ppl:26,since:"May 2023",tier:1,pacs:"HAPAC",cur:1,prof:1},
 {n:"Pia Dandiya",party:"Democrat",seat:"Florida's 22nd District",st:"Elected November 3, 2026; takes office January 3, 2027",tot:58000,ind:48000,pac:10000,fam:7,ppl:8,since:"June 2025",tier:2,pacs:"HAPAC and A4H",cur:1,prof:1},
@@ -279,7 +281,7 @@ const card=p=>{const a=Math.round(p.ind/p.tot*1000)/10,b=Math.round((100-a)*10)/
 <div class="bar" role="img" aria-label="Individuals $${$(p.ind)}${k?`, PACs $${$(p.pac)}`:""}"><i class="a" style="width:${a}%"></i><i class="b" style="width:${b}%"></i></div>
 <div class="split"><span>People $${$(p.ind)}</span>${k?`<b>PACs $${$(p.pac)}</b>`:""}</div>
 ${k?`<div class="pac">PAC money from ${p.pacs}</div>`:""}
-<div class="go">${p.url?`<a href="${p.url}">Read the investigation</a>`:`<span>${p.prof?"Full profile at launch":"In the tracker at launch"}</span>`}</div>
+<div class="go">${p.url?`<a href="${p.url}">Read the investigation</a>`:`<span>${p.prof?"Full profile at launch":"In the tracker at launch"}</span>`}${p.pet?`<a class="pet" href="${p.pet}">Sign the petition</a>`:""}</div>
 </article>`};
 document.getElementById("sitting").innerHTML=P.filter(p=>p.cur).map(card).join("");
 document.getElementById("past").innerHTML=P.filter(p=>!p.cur).map(card).join("");
